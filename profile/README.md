@@ -2,7 +2,16 @@ An **open source** and **cross-platform** gaming platform built on-top of [Godot
 
 This project is powered by [The Modding Community](https://moddingcommunity.com) and a big **work-in-progress** with long ways to go! At this time, the platform is solely developed and maintained by [@gamemann](https://github.com/gamemann). If anybody is interested in contributing to or testing this platform, please feel free to reach out! Anybody is able to create and host servers games under the platform along with registering them into TMC's [server browser](https://moddingcommunity.com/servers/browse) :)
 
-## Features
+## Install / Getting started
+
+Clone [GameSpice Bootstrap](https://github.com/gamespice-platform/bootstrap), which clones every project and links the addons for you. To start a game of your own, use [GameSpice Game Template](https://github.com/gamespice-platform/game-template).
+
+```bash
+git clone https://github.com/gamespice-platform/bootstrap.git
+cd bootstrap && ./bootstrap.sh
+```
+
+## What it does
 - **Community servers first**: anyone can run a server for game on the platform. Servers register themselves, and a live server list shows who is playing right now.
 - **Fully cross-platform**: play in a web browser, on Windows, macOS and Linux, or on a phone or tablet with touch controls.
 - **Browser and native, same match**: web players connect over WebSocket (TCP) and native players over UDP. A single server accepts both, so everyone plays in the same server and match.
@@ -33,3 +42,11 @@ A collection of games created by [@gamemann](https://github.com/gamemann) for de
 - [11 more games...](https://zeesgames.com/#games)
 
 This platform uses [Claude Code](https://claude.com/product/claude-code) (AI) for development. For those interested, check out [Nightly](https://github.com/gamemann/nightly) which is the game dev environment [@gamemann](https://github.com/gamemann) created to maintain this gaming platform and his own game's code.
+
+## Status
+
+GameSpice is still a big work in progress and in active development. A lot of it works, but it is not ready yet.
+
+GameSpice and the games built on it are now over 1.5 million lines of code as a whole. There is a lot to it, and that is a big part of why things take time. It is developed by one person right now, [gamemann](https://github.com/gamemann).
+
+Expect rough edges and breaking changes. No dates are promised. Report problems on the [issue tracker](https://github.com/gamespice-platform/bootstrap/issues).
